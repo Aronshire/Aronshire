@@ -41,6 +41,7 @@ I'm a software developer focused on building native Windows desktop applications
 | :--- | :--- | :--- |
 | [**ValoTools**](https://github.com/Aronshire/ValoTools) | `C#` `.NET 10` `WPF` | Native Windows desktop companion for VALORANT with local Riot Client detection, auto-update support, automated tests, and GitHub Actions release pipelines. |
 | [**valotools-web**](https://github.com/Aronshire/valotools-web) | `TypeScript` `Next.js 15` `Tailwind v4` | Official bilingual (TR/EN) web platform and interactive desktop preview for ValoTools — live at [valotools.aronshire.dev](https://valotools.aronshire.dev). |
+| [**MineLaunch**](https://github.com/Aronshire/MineLaunch) | `TypeScript` `Electron 33` `React` `Vite` `Express` | Open-source white-label Minecraft (Fabric 1.21+) desktop launcher and AuthMe-compatible authentication, Socket.IO session guard, and SHA-256 mod integrity server. |
 | [**node-wistia**](https://github.com/Aronshire/node-wistia) | `JavaScript` `Node.js` `npm` | Published Node.js wrapper for the Wistia Data & Upload APIs (`npm install node-wistia`). |
 | [**Valorant.js**](https://github.com/Aronshire/Valorant.js) | `JavaScript` `Node.js` | Lightweight JavaScript wrapper for VALORANT client and content API endpoints. |
 | [**ValoCord**](https://github.com/Aronshire/ValoCord) | `JavaScript` `Electron` | Cross-platform desktop utility providing customizable Discord Rich Presence integration for VALORANT. |
